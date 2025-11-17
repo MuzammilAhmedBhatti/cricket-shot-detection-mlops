@@ -1,1 +1,18 @@
-/data
+# Python
+__pycache__/
+*.pyc
+
+# Data and models
+data/
+models/
+*.h5
+*.pt
+
+# MLflow
+mlruns/
+mlflow_server/artifacts/
+mlflow_server/mlflow.db
+
+# Env
+.env
+venv/
